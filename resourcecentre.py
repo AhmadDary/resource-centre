@@ -14,6 +14,14 @@ l = [
 ]
 
 
+MENU_MIN = 0
+MENU_MAX = 5
+TYPE_CAMERA = 1
+TYPE_LAPTOP = 2
+AVAILABLE = "Yes"
+LOANED = "No"
+
+
 def menu():
     x = -1
     # valid choices are 0 to 4 (0 = Quit)
