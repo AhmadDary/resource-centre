@@ -22,6 +22,12 @@ AVAILABLE = "Yes"
 LOANED = "No"
 
 
+def print_header(message):
+    print("")
+    print("==============================================")
+    print(message)
+    print("==============================================")
+
 def menu():
     choice = -1
     # valid choices are 0 to 4 (0 = Quit)
